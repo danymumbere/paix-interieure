@@ -1,0 +1,58 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paix Intérieure : Méditation et Résilience</title><meta name="description" content="Application de méditation guidée basée sur la sagesse biblique. Outil de régulation émotionnelle sans dogme pour étudiants et jeunes adultes stressés."><meta name="keywords" content="méditation, biblique, anxiété, bien-être, stoïcisme, santé-mentale, résilience, calme"><link rel="canonical" href="https://danymumbere.github.io/paix-interieure/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Paix Intérieure : Méditation et Résilience"><meta property="og:description" content="Application de méditation guidée basée sur la sagesse biblique. Outil de régulation émotionnelle sans dogme pour étudiants et jeunes adultes stressés."><meta property="og:url" content="https://danymumbere.github.io/paix-interieure/"><meta property="og:image" content="https://danymumbere.github.io/paix-interieure/og.svg"><meta property="og:image:alt" content="Paix Intérieure : Méditation et Résilience"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Paix Intérieure : Méditation et Résilience"><meta name="twitter:description" content="Application de méditation guidée basée sur la sagesse biblique. Outil de régulation émotionnelle sans dogme pour étudiants et jeunes adultes stressés."><meta name="twitter:image" content="https://danymumbere.github.io/paix-interieure/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Paix Intérieure : Méditation et Résilience","description":"Application de méditation guidée basée sur la sagesse biblique. Outil de régulation émotionnelle sans dogme pour étudiants et jeunes adultes stressés.","url":"https://danymumbere.github.io/paix-interieure/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><style>
+  /* Design Mobile-First & Accessibilité */
+  :root { --primary: #4a7c59; --secondary: #d4a373; --bg: #fdfdfd; --text: #333; --shadow: 0 4px 6px rgba(0,0,0,0.1); }
+  * { box-sizing: border-box; }
+  body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: var(--bg); color: var(--text); line-height: 1.6; }
+  .mobile-container { max-width: 600px; margin: 0 auto; padding: 1rem; }
+  nav { display: flex; justify-content: space-around; padding: 1rem; background: #fff; border-bottom: 2px solid var(--primary); position: sticky; top: 0; z-index: 100; }
+  nav button { background: none; border: none; font-weight: 600; color: var(--primary); cursor: pointer; }
+  section { display: none; padding: 1.5rem; }
+  section.active { display: block; }
+  ul { list-style: none; padding: 0; }
+  li { background: #fff; margin-bottom: 1rem; padding: 1.2rem; border-radius: 12px; box-shadow: var(--shadow); border-left: 5px solid var(--primary); }
+  button { padding: 0.8rem 1.2rem; border-radius: 8px; border: 1px solid var(--primary); background: #fff; color: var(--primary); cursor: pointer; font-weight: bold; }
+  button:hover { background: var(--primary); color: #fff; }
+  #select-humeur { width: 100%; padding: 1rem; margin: 1rem 0; border-radius: 8px; border: 1px solid #ccc; }
+  #container-lecteur { background: #fff; padding: 2rem; border-radius: 16px; box-shadow: var(--shadow); text-align: center; }
+  #progress { height: 8px; background: var(--primary); width: 0%; transition: width 0.3s; }
+</style>
+
+<nav id="main-nav" data-feature="navigation-sections">
+  <button id="nav-accueil">Accueil</button>
+  <button id="nav-meditations">Méditations</button>
+  <button id="nav-favoris">Mon Refuge</button>
+</nav>
+
+<main data-feature="mode-hors-ligne" class="mobile-container">
+  <section id="accueil-dashboard" data-feature="design-mobile-first" class="active">
+    <h1>Paix Intérieure</h1>
+    <select id="select-humeur" data-feature="gestion-etat-mental">
+      <option value="">Comment te sens-tu ?</option>
+      <option value="anxiete">Anxieux</option>
+      <option value="deuil">En deuil</option>
+      <option value="pression">Sous pression</option>
+    </select>
+  </section>
+
+  <section id="bibliotheque-meditations" data-feature="filtre-thematique">
+    <input type="text" id="input-search" placeholder="Rechercher un verset...">
+    <button id="btn-anxiete">Anxiété</button>
+    <button id="btn-deuil">Deuil</button>
+    <button id="btn-pression">Pression</button>
+    <ul id="list-meditations" data-feature="lecture-audio-simulee"></ul>
+  </section>
+
+  <section id="refuge-favoris" data-feature="persistance-favoris">
+    <h2>Mon Refuge</h2>
+    <ul id="list-favoris"></ul>
+  </section>
+
+  <section id="lecteur-audio" data-feature="lecture-audio-simulee">
+    <div id="container-lecteur">
+      <button id="btn-play">Lancer la session</button>
+      <button id="btn-add-fav" data-feature="persistance-favoris">Ajouter aux favoris</button>
+      <button id="btn-share-wa" data-feature="partage-whatsapp">Partager sur WhatsApp</button>
+    </div>
+  </section>
+</main>
+<footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=Paix%20Int%C3%A9rieure%20%3A%20M%C3%A9ditation%20et%20R%C3%A9silience%20https%3A%2F%2Fdanymumbere.github.io%2Fpaix-interieure%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fpaix-interieure%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
